@@ -1,211 +1,182 @@
 [[Glibc]]
 arch = "aarch64"
-git-tree-sha1 = "ce527b8568cc491d5d6d8ff1e3394330f2634253"
+git-tree-sha1 = "d59ff0a7448589ed02ea62fa6721199844c57d95"
 libc = "glibc"
 os = "linux"
 
     [[Glibc.download]]
-    sha256 = "87c13d069315e9e798a2723cb80b8edc4bdc5c515c947018501b481179d0f39a"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-aarch64-linux-gnu.tar.gz"
+    sha256 = "43b4c10d535af2c8124782c2e83bc87682f6d890285706963a2e51f3858ca935"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.aarch64-linux-gnu.tar.gz"
 [[Glibc]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b17841df856b9dee50e5e1d4f7bff719829d3b47"
+git-tree-sha1 = "8f5754f1c6f9695b9e6e7b100e1a562a410a99de"
 libc = "glibc"
 os = "linux"
 
     [[Glibc.download]]
-    sha256 = "afc24e5926b2cf489fd3a17c3e7888412e3ec791f27567b33dae59de831ed0b3"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "3e13ebbc284e1ee55d0020c720da3d4e79f8635ca8e92c61b4f6fb03a0e18df9"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.armv6l-linux-gnueabihf.tar.gz"
 [[Glibc]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "42efb4fd89620730141df1409ed3b07cc33f005f"
+git-tree-sha1 = "cdcc958ed162166418f7b4111402aa32c604b7fc"
 libc = "glibc"
 os = "linux"
 
     [[Glibc.download]]
-    sha256 = "c21ce3ab7817b0b627ff947ccda9ef8185d9ea7b2f5734230f2f9ddaba164d70"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "0aae2a9922c7d9bbab84454360d8e69a43b2e5017fd2c239d3c6bfa07f83a103"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.armv7l-linux-gnueabihf.tar.gz"
 [[Glibc]]
 arch = "i686"
-git-tree-sha1 = "77a32010a57f45f28b9d3f119634998045d40762"
+git-tree-sha1 = "f103f075e2f39c8bd222c30fca0cf45cdd2a4653"
 libc = "glibc"
 os = "linux"
 
     [[Glibc.download]]
-    sha256 = "b3bff7ba3829066d718abb0f4fc4317c572e63ad4588b7dc661902ab83a74269"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-i686-linux-gnu.tar.gz"
+    sha256 = "0c4270ae3f7d668d46c62742e34a4d98b2be557a86624e26cf96304bb7cedb1e"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.i686-linux-gnu.tar.gz"
 [[Glibc]]
 arch = "powerpc64le"
-git-tree-sha1 = "3a7698eb60489cf9e775252c88199d2dc17f1520"
+git-tree-sha1 = "2c19fb2fa3eaae1596a83cd6f35fcd9b8a85eb80"
 libc = "glibc"
 os = "linux"
 
     [[Glibc.download]]
-    sha256 = "69f1fc5ea13ff17ebae67c7b0bc1f56fa82ee45b9452c57064fe5b80745cd674"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-powerpc64le-linux-gnu.tar.gz"
-[[Glibc]]
-arch = "riscv64"
-git-tree-sha1 = "0b53c5f8011d4ff42cc30b07b0659623cea7ef65"
-libc = "glibc"
-os = "linux"
-
-    [[Glibc.download]]
-    sha256 = "5cb24bdfdb4cc1d775feae8a9ca3754b5af3875004ceee47e5dc96427515d0b7"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-riscv64-linux-gnu.tar.gz"
+    sha256 = "4795a982d6349486e1b20220ab7e08ddd5d46c9ae901a32e60444fd153ac229d"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.powerpc64le-linux-gnu.tar.gz"
 [[Glibc]]
 arch = "x86_64"
-git-tree-sha1 = "f183cdfe2ba3a5284ad04736219287acc28b17f2"
+git-tree-sha1 = "7542b63e6bde5137f106744d2cb8402f7fe3b47d"
 libc = "glibc"
 os = "linux"
 
     [[Glibc.download]]
-    sha256 = "38ad75fa9cc05f376bac4bf4745be2cd594e0e1114ddb3025a1a3b4d5f5a7c5a"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-Glibc-v2.35.0-x86_64-linux-gnu.tar.gz"
+    sha256 = "3b5c00068b2137958cdaef66739c7e04d5ba135efa7ea0befeaf4ae83efb0f5d"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc.v2.19.2.x86_64-linux-gnu.tar.gz"
 
 [[Glibc-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "c86c6d01a7e60eb0f8e5ec6047b63717339d7b66"
+git-tree-sha1 = "5c094d9567d0ede197723c79e66a0b70fd0a2b2a"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-build_log.download]]
-    sha256 = "5b87cb1cfc5b4aeed2d3a9b0f123e2f454c3659b4e1e99f8690ffd7153590488"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-aarch64-linux-gnu.tar.gz"
+    sha256 = "6db361dcd40f4ab86950829945491b348703b4b490c2dfe3589c5607fd176d0d"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.aarch64-linux-gnu.tar.gz"
 [[Glibc-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "d06192382cc3a8dc29057db22b4f0da9769c4fc0"
+git-tree-sha1 = "cb0a43a4a372519a208c602830ea04b561693fd7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-build_log.download]]
-    sha256 = "6e3c509385aa8951ecff806a463269d519378ab2c77b777fc739519896deac8a"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "c9672d86e4fe97434ddf2d9fa0a5747de9047b485180b92e7989bdc1029b0df0"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.armv6l-linux-gnueabihf.tar.gz"
 [[Glibc-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "4931381d971ca0fa89dfdb95a7fdf0b2782fd1ed"
+git-tree-sha1 = "0c0ebd48694fe6061a45fbdcc327674196056cb8"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-build_log.download]]
-    sha256 = "ba117286199ded7b77d78254d362059eb3567df11d4b1625da751db5e0e3dbf0"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "a3a8170f42a8ac0e7b20e56faf2cff09daddf2d3a6fdd774882be2746470071c"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.armv7l-linux-gnueabihf.tar.gz"
 [[Glibc-build_log]]
 arch = "i686"
-git-tree-sha1 = "ed10e9b32e9f3dadfc0c081b8ba03cd38c9aab23"
+git-tree-sha1 = "8f0539763a6a713b3fb7c4bdeffdf04cfd0c8d4d"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-build_log.download]]
-    sha256 = "483c5d1a1883d35c3eb71a5e02299f7677dd6ab66a51031dc93396f2fdd366d7"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-i686-linux-gnu.tar.gz"
+    sha256 = "561b42a70f09ea526782a7b40ecac4f581095fe4cf2f19264ff2e34d39b5664a"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.i686-linux-gnu.tar.gz"
 [[Glibc-build_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "c8a9fb1dd4bce07090ace934c20aa96e389e2055"
+git-tree-sha1 = "7bfdce2e3532b5d0f572782ad2c67c144fa9dea2"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-build_log.download]]
-    sha256 = "d169f8b9ee6a76fda4a698a8be805e174bf51da9cd1bd23ffa93a24bfa09b889"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-powerpc64le-linux-gnu.tar.gz"
-[[Glibc-build_log]]
-arch = "riscv64"
-git-tree-sha1 = "70df8af2ee4ad02f5126a934226c764f4287c6f2"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[Glibc-build_log.download]]
-    sha256 = "34997a7e73664034d701962edc176e983683118fdf3ed547fb5e7bbf8ac996ff"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-riscv64-linux-gnu.tar.gz"
+    sha256 = "f14dda78b0d53e75d809dd65026a9edf6585ef1f3354ab7b820e86e1e15d170b"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.powerpc64le-linux-gnu.tar.gz"
 [[Glibc-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "0e8df6047205428450986db31c10f5a6229bd2e3"
+git-tree-sha1 = "1eb4e4472679eded8ba89559114445f42757c4d7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-build_log.download]]
-    sha256 = "7cf035bc218e998def50048df92a4e9aaac08f5944c074a45b5a6e31bf436506"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-build_log-v2.35.0-x86_64-linux-gnu.tar.gz"
+    sha256 = "0b110d43282f7eda50904027fc7fca67a1489119c450715a20e81bfa8838b695"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-build_log.v2.19.2.x86_64-linux-gnu.tar.gz"
 
 [[Glibc-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "1be67747b4bd879d2e42bf1f0ea6cd9ead2cb7cb"
+git-tree-sha1 = "d6ee6ac162c7866cf38ea5f17aa624d92af80ad1"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-extract_log.download]]
-    sha256 = "6357925e531c43d2aff4967cfa98eb582443b2f19c0f66cf1e6f1c1f087759b8"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-aarch64-linux-gnu.tar.gz"
+    sha256 = "9e52027e74aadf8da6d993dcfd68e27c9ba58a46d1bca25beb2172a9b874daeb"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.aarch64-linux-gnu.tar.gz"
 [[Glibc-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "99986b69903fc10737f417975ae9f88db5d01a15"
+git-tree-sha1 = "bef667c765fdcfc39de91c3301532fde6051c44a"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-extract_log.download]]
-    sha256 = "08197cc7b1f46c4d07ce76327e97d7e523f96c575e62e55f26cb29503b075143"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "3fe8ab04916d43488cfa73b6cbd57209f37cb868f0803350935c921d534a9dc2"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.armv6l-linux-gnueabihf.tar.gz"
 [[Glibc-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "c90ba94b27cbb5c9bd3a1ff7cbd966d6aa666276"
+git-tree-sha1 = "74f969ae07be97c4a3905f37dc98a7962b2d7df4"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-extract_log.download]]
-    sha256 = "3b8ce42131748c6cc92d75e808a16070d9ba49736085e89c802f6538364343ff"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "6cc9725ec629d150977e27197036d7752bd4492087911ab6bd3cacff30d28d4f"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.armv7l-linux-gnueabihf.tar.gz"
 [[Glibc-extract_log]]
 arch = "i686"
-git-tree-sha1 = "0bfcdcda7c156b5c5348b78b8d7a53d2f1505c75"
+git-tree-sha1 = "97c9edf580051253584ad5d8731b4e2bcb59aa56"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-extract_log.download]]
-    sha256 = "6c8a0af7b88421823dbc4b8cbfb9056ac46aca1886e2794cb31937d760c01836"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-i686-linux-gnu.tar.gz"
+    sha256 = "444e9ece9c53b6bcb256ff16c1f91e539413788e27572e73158346a96188cfc1"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.i686-linux-gnu.tar.gz"
 [[Glibc-extract_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "54d7b8718dd69392e76d3acaab133f12b8edbdd3"
+git-tree-sha1 = "3225506378b9efd87853da86a47c6dcc739cd06b"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-extract_log.download]]
-    sha256 = "41809d363ba392165b0fbe1a91d45f1b4ce6f8495d99ae79be6422866d300b31"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-powerpc64le-linux-gnu.tar.gz"
-[[Glibc-extract_log]]
-arch = "riscv64"
-git-tree-sha1 = "f6017ebfb383227244fb90244bd825acd9fad24e"
-lazy = true
-libc = "glibc"
-os = "linux"
-
-    [[Glibc-extract_log.download]]
-    sha256 = "b9993970119cb557734cc229adae06ad37e28a320b80b13b1d1f61d4a51b517c"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-riscv64-linux-gnu.tar.gz"
+    sha256 = "2332b8522b033cc66540e4ac704708132e421a2e4045018c4a091eaf36eafb96"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.powerpc64le-linux-gnu.tar.gz"
 [[Glibc-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "b644d9ec35639b2165e0827f0e9550d6a6882678"
+git-tree-sha1 = "d83e8f39cd1114b45059a2e689287b56203c73d7"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Glibc-extract_log.download]]
-    sha256 = "b0c2dc5c3ab9a7153e726326ef06956e9e0a2f182fcc6fb098b87c0cd9cf13e6"
-    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.35.0/Glibc-extract_log-v2.35.0-x86_64-linux-gnu.tar.gz"
+    sha256 = "ae34dc73ce36db87299678c8caf8b8d487e2cdba425c02bb4066b3eac4f76cc6"
+    url = "https://github.com/JuliaBinaryWrappers/Glibc_jll.jl/releases/download/Glibc-v2.19.2/Glibc-extract_log.v2.19.2.x86_64-linux-gnu.tar.gz"
